@@ -1,0 +1,20 @@
+{
+  "name": "dolpheyn-skills",
+  "version": "0.1.0",
+  "description": "Faris's agent skills. Currently one: icc-talk, inner-circle colloquial English.",
+  "author": {
+    "name": "Dolpheyn",
+    "url": "https://github.com/Dolpheyn"
+  },
+  "repository": "https://github.com/Dolpheyn/skills",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "writing",
+    "voice",
+    "colloquial"
+  ],
+  "skills": [
+    "./skills/productivity/icc-talk"
+  ]
+}

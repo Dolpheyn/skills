@@ -1,0 +1,23 @@
+{
+  "name": "dolpheyn",
+  "owner": {
+    "name": "Dolpheyn",
+    "url": "https://github.com/Dolpheyn"
+  },
+  "description": "Faris's agent skills, as an installable plugin.",
+  "plugins": [
+    {
+      "name": "dolpheyn-skills",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Faris's agent skills (icc-talk: inner-circle colloquial English).",
+      "category": "productivity",
+      "keywords": [
+        "skills",
+        "writing",
+        "voice",
+        "colloquial"
+      ]
+    }
+  ]
+}

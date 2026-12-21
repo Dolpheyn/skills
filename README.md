@@ -64,4 +64,4 @@ Update with `git -C ~/skills pull`.
 
 **Model-invoked**
 
-- **[icc-talk](./skills/productivity/icc-talk/SKILL.md)**: Talk in inner-circle colloquial English, not exam prose. The rules, plus 30 side-by-side formal vs colloquial pairs in [contrasts.md](./skills/productivity/icc-talk/contrasts.md).
+- **[icc-talk](./skills/productivity/icc-talk/SKILL.md)**: Talk in inner-circle colloquial English, not exam prose. The rules, plus 30 side-by-side formal vs colloquial pairs.
